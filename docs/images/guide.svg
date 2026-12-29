@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img">
+<title>A third layout replaces the oldest member of the pair</title>
+<rect width="960" height="244" rx="20" fill="#101827"/>
+<g transform="translate(160,0)">
+<path d="M145 85h30m-9 -9 9 9 -9 9" fill="none" stroke="#667a96" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<rect x="-83" y="44" width="166" height="86" rx="15" fill="#384d6c"/>
+<rect x="-83" y="38" width="166" height="84" rx="15" fill="#23344e"/>
+<text x="0" y="90" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#7edacf">FR</text>
+<text x="0" y="179" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#7edacf">Menu bar</text>
+<text x="0" y="210" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#d5e0f1">Choose French</text>
+</g>
+<g transform="translate(480,0)">
+<path d="M145 85h30m-9 -9 9 9 -9 9" fill="none" stroke="#667a96" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<rect x="-83" y="44" width="166" height="86" rx="15" fill="#384d6c"/>
+<rect x="-83" y="38" width="166" height="84" rx="15" fill="#23344e"/>
+<text x="0" y="90" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#92baff">DE</text>
+<text x="0" y="179" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#92baff">Menu bar</text>
+<text x="0" y="210" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#d5e0f1">Choose German</text>
+</g>
+<g transform="translate(800,0)">
+<rect x="-83" y="44" width="166" height="86" rx="15" fill="#384d6c"/>
+<rect x="-83" y="38" width="166" height="84" rx="15" fill="#23344e"/>
+<text x="0" y="90" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#ffbb85">FR</text>
+<text x="0" y="179" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#ffbb85">Caps Lock</text>
+<text x="0" y="210" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#d5e0f1">Return to French</text>
+</g>
+</svg>

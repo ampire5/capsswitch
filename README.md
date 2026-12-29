@@ -13,6 +13,14 @@ macOS can switch layouts with Caps Lock, but it waits for the key to be released
 - **No permissions.** No Accessibility or Input Monitoring: capsswitch does not see your keystrokes.
 - **One file**, ~100 lines of Swift: [`main.swift`](main.swift).
 
+## What happens after a third layout
+
+Start with English, select French and then select German from the menu bar. The next Caps Lock press returns to French. Another press selects German again. The pair survives a restart.
+
+![A third layout replaces the oldest member of the pair](docs/images/guide.svg)
+
+[Roadmap](ROADMAP.md)
+
 ## Install
 
 ```sh
